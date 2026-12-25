@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Uncapped Pickups</name>
+    <directory>uncapped-pickups</directory>
+    <description>解除硬币、炸弹和钥匙的数量上限，并忽略 Deep Pockets 只能把硬币上限提高到 999 的限制。实际拾取量会保存，HUD 会在原版数字右侧补画剩余位数。
+
+Removes the coin, bomb and key caps. Deep Pockets no longer defines a 999 coin ceiling. True counts persist across save and continue.</description>
+    <version>0.1.0</version>
+    <visibility>Private</visibility>
+    <tag id="Lua"/>
+    <tag id="Pickups"/>
+    <tag id="Tweaks"/>
+</metadata>
